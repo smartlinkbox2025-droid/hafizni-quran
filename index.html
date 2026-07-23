@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b6b4f" />
+  <meta name="description" content="تطبيق مبسط لحفظ القرآن بالسماع والتكرار" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <title>حفّظني القرآن</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button id="homeBtn" class="icon-btn" aria-label="الرئيسية">⌂</button>
+      <div>
+        <h1>حفّظني القرآن</h1>
+        <p>اسمع • ردّد • احفظ</p>
+      </div>
+      <button id="installBtn" class="icon-btn hidden" aria-label="تثبيت التطبيق">⬇</button>
+    </header>
+
+    <main id="app" class="content" aria-live="polite"></main>
+
+    <footer class="footer">
+      <span id="networkState">متصل بالإنترنت</span>
+      <span>البيانات محفوظة على جهازك</span>
+    </footer>
+  </div>
+
+  <audio id="player" preload="metadata"></audio>
+  <script src="app.js" defer></script>
+</body>
+</html>
